@@ -2,7 +2,7 @@
 
 Personal portfolio of Rahul R Borkar, a Python Full Stack Developer from Bengaluru, India, showcasing full-stack, enterprise, and AI/computer vision projects.
 
-**Live site:** https://YOUR-SITE-URL/
+**Live site:** https://my-portfolio-ten-kohl-67.vercel.app/
 
 ## Tech Stack
 - React 19
